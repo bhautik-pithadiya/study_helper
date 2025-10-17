@@ -1,0 +1,32 @@
+# FastAPI and web framework dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Pydantic for data validation
+pydantic
+pydantic-settings
+
+# AI/ML dependencies
+transformers
+torch
+accelerate
+bitsandbytes
+
+# Hugging Face dependencies
+huggingface-hub
+
+
+
+# Logging and monitoring
+python-json-logger
+loguru
+
+# Environment variables
+python-dotenv
+
+
+
+# Optional: for better performance
+# orjson
+# ujson
